@@ -1,0 +1,224 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sriha\\OneDrive\\Desktop\\Projects_Dotnet\\LibraryManagementSystem-main\\BackEnd\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CDD815F8-DB58-4465-92F3-C4CF561607AE}|BackEnd\\BackEnd.csproj|c:\\users\\sriha\\onedrive\\desktop\\projects_dotnet\\librarymanagementsystem-main\\backend\\backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDD815F8-DB58-4465-92F3-C4CF561607AE}|BackEnd\\BackEnd.csproj|solutionrelative:backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDD815F8-DB58-4465-92F3-C4CF561607AE}|BackEnd\\BackEnd.csproj|c:\\users\\sriha\\onedrive\\desktop\\projects_dotnet\\librarymanagementsystem-main\\backend\\backend\\data access\\idataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDD815F8-DB58-4465-92F3-C4CF561607AE}|BackEnd\\BackEnd.csproj|solutionrelative:backend\\data access\\idataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDD815F8-DB58-4465-92F3-C4CF561607AE}|BackEnd\\BackEnd.csproj|c:\\users\\sriha\\onedrive\\desktop\\projects_dotnet\\librarymanagementsystem-main\\backend\\backend\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CDD815F8-DB58-4465-92F3-C4CF561607AE}|BackEnd\\BackEnd.csproj|solutionrelative:backend\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDD815F8-DB58-4465-92F3-C4CF561607AE}|BackEnd\\BackEnd.csproj|c:\\users\\sriha\\onedrive\\desktop\\projects_dotnet\\librarymanagementsystem-main\\backend\\backend\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDD815F8-DB58-4465-92F3-C4CF561607AE}|BackEnd\\BackEnd.csproj|solutionrelative:backend\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDD815F8-DB58-4465-92F3-C4CF561607AE}|BackEnd\\BackEnd.csproj|c:\\users\\sriha\\onedrive\\desktop\\projects_dotnet\\librarymanagementsystem-main\\backend\\backend\\models\\modelbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDD815F8-DB58-4465-92F3-C4CF561607AE}|BackEnd\\BackEnd.csproj|solutionrelative:backend\\models\\modelbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDD815F8-DB58-4465-92F3-C4CF561607AE}|BackEnd\\BackEnd.csproj|c:\\users\\sriha\\onedrive\\desktop\\projects_dotnet\\librarymanagementsystem-main\\backend\\backend\\data access\\bookcategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDD815F8-DB58-4465-92F3-C4CF561607AE}|BackEnd\\BackEnd.csproj|solutionrelative:backend\\data access\\bookcategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDD815F8-DB58-4465-92F3-C4CF561607AE}|BackEnd\\BackEnd.csproj|c:\\users\\sriha\\onedrive\\desktop\\projects_dotnet\\librarymanagementsystem-main\\backend\\backend\\data access\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDD815F8-DB58-4465-92F3-C4CF561607AE}|BackEnd\\BackEnd.csproj|solutionrelative:backend\\data access\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDD815F8-DB58-4465-92F3-C4CF561607AE}|BackEnd\\BackEnd.csproj|c:\\users\\sriha\\onedrive\\desktop\\projects_dotnet\\librarymanagementsystem-main\\backend\\backend\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CDD815F8-DB58-4465-92F3-C4CF561607AE}|BackEnd\\BackEnd.csproj|solutionrelative:backend\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDD815F8-DB58-4465-92F3-C4CF561607AE}|BackEnd\\BackEnd.csproj|c:\\users\\sriha\\onedrive\\desktop\\projects_dotnet\\librarymanagementsystem-main\\backend\\backend\\data access\\dataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDD815F8-DB58-4465-92F3-C4CF561607AE}|BackEnd\\BackEnd.csproj|solutionrelative:backend\\data access\\dataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDD815F8-DB58-4465-92F3-C4CF561607AE}|BackEnd\\BackEnd.csproj|c:\\users\\sriha\\onedrive\\desktop\\projects_dotnet\\librarymanagementsystem-main\\backend\\backend\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CDD815F8-DB58-4465-92F3-C4CF561607AE}|BackEnd\\BackEnd.csproj|solutionrelative:backend\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDD815F8-DB58-4465-92F3-C4CF561607AE}|BackEnd\\BackEnd.csproj|c:\\users\\sriha\\onedrive\\desktop\\projects_dotnet\\librarymanagementsystem-main\\backend\\backend\\controllers\\librarycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDD815F8-DB58-4465-92F3-C4CF561607AE}|BackEnd\\BackEnd.csproj|solutionrelative:backend\\controllers\\librarycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDD815F8-DB58-4465-92F3-C4CF561607AE}|BackEnd\\BackEnd.csproj|c:\\users\\sriha\\onedrive\\desktop\\projects_dotnet\\librarymanagementsystem-main\\backend\\backend\\data access\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDD815F8-DB58-4465-92F3-C4CF561607AE}|BackEnd\\BackEnd.csproj|solutionrelative:backend\\data access\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\sriha\\OneDrive\\Desktop\\Projects_Dotnet\\LibraryManagementSystem-main\\BackEnd\\BackEnd\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "BackEnd\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\sriha\\OneDrive\\Desktop\\Projects_Dotnet\\LibraryManagementSystem-main\\BackEnd\\BackEnd\\Properties\\launchSettings.json",
+              "RelativeToolTip": "BackEnd\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-10T22:51:58.293Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\sriha\\OneDrive\\Desktop\\Projects_Dotnet\\LibraryManagementSystem-main\\BackEnd\\BackEnd\\Program.cs",
+              "RelativeDocumentMoniker": "BackEnd\\Program.cs",
+              "ToolTip": "C:\\Users\\sriha\\OneDrive\\Desktop\\Projects_Dotnet\\LibraryManagementSystem-main\\BackEnd\\BackEnd\\Program.cs",
+              "RelativeToolTip": "BackEnd\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T21:01:30.08Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\Users\\sriha\\OneDrive\\Desktop\\Projects_Dotnet\\LibraryManagementSystem-main\\BackEnd\\BackEnd\\Data Access\\Book.cs",
+              "RelativeDocumentMoniker": "BackEnd\\Data Access\\Book.cs",
+              "ToolTip": "C:\\Users\\sriha\\OneDrive\\Desktop\\Projects_Dotnet\\LibraryManagementSystem-main\\BackEnd\\BackEnd\\Data Access\\Book.cs",
+              "RelativeToolTip": "BackEnd\\Data Access\\Book.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T21:01:30.081Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BookCategory.cs",
+              "DocumentMoniker": "C:\\Users\\sriha\\OneDrive\\Desktop\\Projects_Dotnet\\LibraryManagementSystem-main\\BackEnd\\BackEnd\\Data Access\\BookCategory.cs",
+              "RelativeDocumentMoniker": "BackEnd\\Data Access\\BookCategory.cs",
+              "ToolTip": "C:\\Users\\sriha\\OneDrive\\Desktop\\Projects_Dotnet\\LibraryManagementSystem-main\\BackEnd\\BackEnd\\Data Access\\BookCategory.cs",
+              "RelativeToolTip": "BackEnd\\Data Access\\BookCategory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T21:01:30.083Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ModelBase.cs",
+              "DocumentMoniker": "C:\\Users\\sriha\\OneDrive\\Desktop\\Projects_Dotnet\\LibraryManagementSystem-main\\BackEnd\\BackEnd\\Models\\ModelBase.cs",
+              "RelativeDocumentMoniker": "BackEnd\\Models\\ModelBase.cs",
+              "ToolTip": "C:\\Users\\sriha\\OneDrive\\Desktop\\Projects_Dotnet\\LibraryManagementSystem-main\\BackEnd\\BackEnd\\Models\\ModelBase.cs",
+              "RelativeToolTip": "BackEnd\\Models\\ModelBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T21:01:30.085Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\sriha\\OneDrive\\Desktop\\Projects_Dotnet\\LibraryManagementSystem-main\\BackEnd\\BackEnd\\Models\\User.cs",
+              "RelativeDocumentMoniker": "BackEnd\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\sriha\\OneDrive\\Desktop\\Projects_Dotnet\\LibraryManagementSystem-main\\BackEnd\\BackEnd\\Models\\User.cs",
+              "RelativeToolTip": "BackEnd\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T21:01:30.087Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\sriha\\OneDrive\\Desktop\\Projects_Dotnet\\LibraryManagementSystem-main\\BackEnd\\BackEnd\\appsettings.json",
+              "RelativeDocumentMoniker": "BackEnd\\appsettings.json",
+              "ToolTip": "C:\\Users\\sriha\\OneDrive\\Desktop\\Projects_Dotnet\\LibraryManagementSystem-main\\BackEnd\\BackEnd\\appsettings.json",
+              "RelativeToolTip": "BackEnd\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-10T21:01:30.089Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IDataAccess.cs",
+              "DocumentMoniker": "C:\\Users\\sriha\\OneDrive\\Desktop\\Projects_Dotnet\\LibraryManagementSystem-main\\BackEnd\\BackEnd\\Data Access\\IDataAccess.cs",
+              "RelativeDocumentMoniker": "BackEnd\\Data Access\\IDataAccess.cs",
+              "ToolTip": "C:\\Users\\sriha\\OneDrive\\Desktop\\Projects_Dotnet\\LibraryManagementSystem-main\\BackEnd\\BackEnd\\Data Access\\IDataAccess.cs",
+              "RelativeToolTip": "BackEnd\\Data Access\\IDataAccess.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T21:01:30.078Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DataAccess.cs",
+              "DocumentMoniker": "C:\\Users\\sriha\\OneDrive\\Desktop\\Projects_Dotnet\\LibraryManagementSystem-main\\BackEnd\\BackEnd\\Data Access\\DataAccess.cs",
+              "RelativeDocumentMoniker": "BackEnd\\Data Access\\DataAccess.cs",
+              "ToolTip": "C:\\Users\\sriha\\OneDrive\\Desktop\\Projects_Dotnet\\LibraryManagementSystem-main\\BackEnd\\BackEnd\\Data Access\\DataAccess.cs",
+              "RelativeToolTip": "BackEnd\\Data Access\\DataAccess.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAA+wFUAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T21:01:30.076Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\sriha\\OneDrive\\Desktop\\Projects_Dotnet\\LibraryManagementSystem-main\\BackEnd\\BackEnd\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "BackEnd\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\sriha\\OneDrive\\Desktop\\Projects_Dotnet\\LibraryManagementSystem-main\\BackEnd\\BackEnd\\appsettings.Development.json",
+              "RelativeToolTip": "BackEnd\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-10T22:12:40.548Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "LibraryController.cs",
+              "DocumentMoniker": "C:\\Users\\sriha\\OneDrive\\Desktop\\Projects_Dotnet\\LibraryManagementSystem-main\\BackEnd\\BackEnd\\Controllers\\LibraryController.cs",
+              "RelativeDocumentMoniker": "BackEnd\\Controllers\\LibraryController.cs",
+              "ToolTip": "C:\\Users\\sriha\\OneDrive\\Desktop\\Projects_Dotnet\\LibraryManagementSystem-main\\BackEnd\\BackEnd\\Controllers\\LibraryController.cs",
+              "RelativeToolTip": "BackEnd\\Controllers\\LibraryController.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAYwE0AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T21:01:30.074Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\sriha\\OneDrive\\Desktop\\Projects_Dotnet\\LibraryManagementSystem-main\\BackEnd\\BackEnd\\Data Access\\Order.cs",
+              "RelativeDocumentMoniker": "BackEnd\\Data Access\\Order.cs",
+              "ToolTip": "C:\\Users\\sriha\\OneDrive\\Desktop\\Projects_Dotnet\\LibraryManagementSystem-main\\BackEnd\\BackEnd\\Data Access\\Order.cs",
+              "RelativeToolTip": "BackEnd\\Data Access\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T21:01:30.002Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
